@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 263872,
-    "path": "\\\\?\\C:\\github\\poiesis\\canberra-griffin-midrise-office-building\\dist\\canberra-griffin-midrise-office-building.10d",
+    "path": "\\/?/<workspace>/poiesis/canberra-griffin-midrise-office-building/dist/canberra-griffin-midrise-office-building.10d",
     "sha256": "36125a2b58f1e7f1a20fb23f77e856fa608e440d1029dbce73a8e9ec5eb328fd"
   },
   "textures": {
