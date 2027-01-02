@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      183.75,
-      40.279998779296875,
-      183.75
+      187.40870666503906,
+      40.81587600708008,
+      187.40870666503906
     ],
     "bounds_min": [
-      -183.75,
-      0.0,
-      -183.75
+      -187.40870666503906,
+      -0.20887500047683716,
+      -187.40870666503906
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 735.5748291015625,
+    "camera_distance": 750.21484375,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      20.139999389648438,
+      20.30350112915039,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 735.5748291015625,
+    "requested_camera_distance": 750.21484375,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 15568,
-    "vertex_count": 7942,
+    "triangle_count": 61776,
+    "vertex_count": 31046,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 263872,
-    "path": "\\/?/<workspace>/poiesis/canberra-griffin-midrise-office-building/dist/canberra-griffin-midrise-office-building.10d",
-    "sha256": "36125a2b58f1e7f1a20fb23f77e856fa608e440d1029dbce73a8e9ec5eb328fd"
+    "bytes": 873408,
+    "path": "\\\\?\\C:\\github\\poiesis\\canberra-griffin-midrise-office-building\\dist\\canberra-griffin-midrise-office-building.10d",
+    "sha256": "1590a5de40cc9165c0fe5495f7e5828e7b4e1576d967c8e3a310b251832a60c3"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/canberra-griffin-midrise-office-building.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\canberra-griffin-midrise-office-building\\dist\\canberra-griffin-midrise-office-building.hmc",
+    "hmc_sha256": "b8ce4a41e25b7707519eaa8f4ff97c66640a0af040197e2edf24e00a934e4688",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 210381,
-      "camera_distance_applied": 735.5748291015625,
-      "camera_distance_requested": 735.5748291015625,
+      "bytes": 683128,
+      "camera_distance_applied": 750.21484375,
+      "camera_distance_requested": 750.21484375,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        20.139999389648438,
+        20.30350112915039,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "0769f5d8a85decf5539af8ca7e0f8ba637f45704a86e2256d9df18918cb445cb",
-      "width": 2048
+      "height": 768,
+      "sha256": "33dea9dff49b59242d2ed199c1a9c8a316f410f3b9d15618dabb9832300cc744",
+      "width": 768
     },
     {
-      "bytes": 169388,
-      "camera_distance_applied": 735.5748291015625,
-      "camera_distance_requested": 735.5748291015625,
+      "bytes": 675143,
+      "camera_distance_applied": 750.21484375,
+      "camera_distance_requested": 750.21484375,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        20.139999389648438,
+        20.30350112915039,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "cff2491af607e0e345b9bce6451a46683e7fed700841577562f2873c35155475",
-      "width": 2048
+      "height": 768,
+      "sha256": "cf1e684874f8cff3d4f4cf6b5cac6e71ef0ca4ad582839cd479cca0931029689",
+      "width": 768
     },
     {
-      "bytes": 150729,
-      "camera_distance_applied": 735.5748291015625,
-      "camera_distance_requested": 735.5748291015625,
+      "bytes": 673752,
+      "camera_distance_applied": 750.21484375,
+      "camera_distance_requested": 750.21484375,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        20.139999389648438,
+        20.30350112915039,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "8ebbc4fb994df91272e0946d192ba062267a2c53a0ed75596dfd5e3ddf94e717",
-      "width": 2048
+      "height": 768,
+      "sha256": "3ffd4e848f03fa4b4c2e4f4b04c590d5ad60259d41670ac82034d37cd6935e14",
+      "width": 768
     }
   ]
 }
